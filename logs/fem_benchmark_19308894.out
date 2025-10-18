@@ -1,0 +1,28 @@
+==========================================
+FEM Accuracy Benchmark
+==========================================
+Job ID: 19308894
+Node: d1cmp021
+Date: Fri Oct 17 00:43:44 EDT 2025
+==========================================
+Testing FEM accuracy at multiple resolutions
+Resolutions: 92×92, 256×256
+Comparing against analytical solutions
+==========================================
+[2025-10-17 00:43:53] ================================================================================
+[2025-10-17 00:43:53] FEM ACCURACY BENCHMARK
+[2025-10-17 00:43:53] ================================================================================
+[2025-10-17 00:43:53] Resolutions: [92, 256]
+[2025-10-17 00:43:53] Number of tests: 100
+[2025-10-17 00:43:53] Frequency range: [1, 10]
+[2025-10-17 00:43:53] Output directory: fem_benchmark
+[2025-10-17 00:43:53] 
+[2025-10-17 00:43:53] Benchmarking FEM accuracy at resolutions: [92, 256]
+[2025-10-17 00:43:53] Frequency range: (1, 10), Number of tests: 100
+[2025-10-17 00:43:53] 
+Testing FEM at 92×92 resolution...
+[2025-10-17 00:47:18]   MSE:         mean=7.44e-07, std=3.50e-06, max=2.04e-05
+[2025-10-17 00:47:18]   L∞:          mean=7.07e-04, std=1.62e-03, max=9.25e-03
+[2025-10-17 00:47:18]   Relative L2: mean=0.6846, std=0.1046
+[2025-10-17 00:47:18] 
+Testing FEM at 256×256 resolution...

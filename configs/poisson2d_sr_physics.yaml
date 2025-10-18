@@ -1,0 +1,74 @@
+# Physics-informed configuration for 2D Poisson super-resolution
+# Incorporates physics constraints to ensure solution satisfies Poisson equation
+
+train_dataset:
+  dataset:
+    name: poisson2d-sr-online
+    args:
+      num_samples: 10000
+      hr_resolution: 256
+      lr_resolution: 92
+      freq_range: [1, 10]
+      sample_types: ['single', 'pair', 'superposition']
+      downsample_method: bilinear
+      use_antialias: false
+      seed: 42
+  batch_size: 6  # Smaller due to physics branch
+
+val_dataset:
+  dataset:
+    name: poisson2d-sr-online-fixed
+    args:
+      num_samples: 1000
+      hr_resolution: 256
+      lr_resolution: 92
+      freq_range: [1, 10]
+      sample_types: ['single', 'pair', 'superposition']
+      downsample_method: bilinear
+      seed: 123456
+  batch_size: 6
+
+model:
+  name: sr-physics-informed
+  args:
+    in_channels: 1
+    out_channels: 1
+    base_channels: 64
+    num_levels: 4
+    kernel_size: 3
+    padding_mode: reflect
+    lr_size: 92
+    hr_size: 256
+    use_source_term: true  # Use source term as additional input
+
+optimizer:
+  name: adam
+  args:
+    lr: 5.0e-4  # Lower LR for physics-informed training
+
+# Loss configuration with physics constraints
+loss_weights:
+  mse: 1.0          # Solution accuracy
+  gradient: 0.1     # Edge preservation
+  physics: 0.01     # Physics consistency (Poisson equation)
+  frequency: 0.001  # Frequency domain accuracy
+
+# Training settings
+epoch_max: 500  # Longer training for physics-informed
+epoch_val: 1
+epoch_vis: 10
+early_stopping_patience: 70
+
+# Learning rate scheduler
+reduce_lr_on_plateau:
+  mode: min
+  factor: 0.5
+  patience: 30
+  threshold: 1.0e-7
+  min_lr: 1.0e-8
+  cooldown: 10
+  verbose: true
+
+grad_clip: 1.0
+use_double_precision: false
+seed: 42

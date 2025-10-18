@@ -1,0 +1,68 @@
+early_stopping_patience: 50
+epoch_max: 300
+epoch_val: 1
+epoch_vis: 10
+grad_clip: 1.0
+loss_weights:
+  mse: 1.0
+model:
+  args:
+    base_channels: 64
+    hr_size: 256
+    in_channels: 1
+    initial_upsample: bilinear
+    kernel_size: 3
+    lr_size: 92
+    num_levels: 5
+    out_channels: 1
+    padding_mode: reflect
+  name: sr-unet-direct
+optimizer:
+  args:
+    lr: 0.001
+  name: adam
+reduce_lr_on_plateau:
+  cooldown: 5
+  factor: 0.5
+  min_lr: 1.0e-07
+  mode: min
+  patience: 20
+  threshold: 1.0e-07
+  verbose: true
+seed: 42
+train_dataset:
+  batch_size: 16
+  dataset:
+    args:
+      downsample_method: bilinear
+      freq_range:
+      - 1
+      - 10
+      hr_resolution: 256
+      lr_resolution: 92
+      num_samples: 10000
+      sample_types:
+      - single
+      - pair
+      - superposition
+      seed: 42
+      use_antialias: false
+    name: poisson2d-sr-online
+use_double_precision: false
+val_dataset:
+  batch_size: 16
+  dataset:
+    args:
+      downsample_method: bilinear
+      freq_range:
+      - 1
+      - 10
+      hr_resolution: 256
+      lr_resolution: 92
+      num_samples: 1000
+      sample_types:
+      - single
+      - pair
+      - superposition
+      seed: 123456
+    name: poisson2d-sr-online-fixed

@@ -1,0 +1,49 @@
+==========================================
+Starting Super-Resolution Training (Baseline)
+==========================================
+Job ID: 19306528
+Node: s1cmp005
+GPU: NVIDIA A100 80GB PCIe
+Date: Thu Oct 16 23:58:45 EDT 2025
+==========================================
+Configuration:
+  Model: sr-unet-direct
+  Resolution: 92x92 → 256x256
+  Target accuracy: < 1e-8 MSE
+==========================================
+[2025-10-16 23:58:51] Model: #params=20.55M
+[2025-10-16 23:58:51] Starting training...
+[2025-10-16 23:58:51] train dataset: size=10000
+[2025-10-16 23:58:51]   lr_solution: shape=(1, 92, 92)
+[2025-10-16 23:58:51]   hr_solution: shape=(1, 256, 256)
+[2025-10-16 23:58:51]   lr_source: shape=(1, 92, 92)
+[2025-10-16 23:58:51]   hr_source: shape=(1, 256, 256)
+[2025-10-16 23:58:51]   metadata: dict with 4 items
+[2025-10-16 23:58:51] val dataset: size=1000
+[2025-10-16 23:58:51]   lr_solution: shape=(1, 92, 92)
+[2025-10-16 23:58:51]   hr_solution: shape=(1, 256, 256)
+[2025-10-16 23:58:51]   lr_source: shape=(1, 92, 92)
+[2025-10-16 23:58:51]   hr_source: shape=(1, 256, 256)
+[2025-10-16 23:58:51]   metadata: dict with 4 items
+==========================================
+Training completed at Thu Oct 16 23:58:52 EDT 2025
+Results saved to: save/sr_baseline/
+==========================================
+Running evaluation on best model...
+[2025-10-16 23:58:55] Evaluating model from: save/sr_baseline/epoch-best.pth
+[2025-10-16 23:58:55] Output directory: results/sr_baseline/epoch-best
+==========================================
+Evaluation completed
+Results saved to: results/sr_baseline/
+==========================================
+Running accuracy test against FEM...
+[2025-10-16 23:58:58] ============================================================
+[2025-10-16 23:58:58] Super-Resolution Accuracy Test
+[2025-10-16 23:58:58] ============================================================
+[2025-10-16 23:58:58] Config: configs/poisson2d_sr_baseline.yaml
+[2025-10-16 23:58:58] Checkpoint: save/sr_baseline/epoch-best.pth
+[2025-10-16 23:58:58] Frequency range: [1, 10]
+[2025-10-16 23:58:58] Number of tests: 50
+==========================================
+All tasks completed successfully!
+Final results in: test_results/sr_baseline/

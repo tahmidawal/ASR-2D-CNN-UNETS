@@ -1,0 +1,67 @@
+==========================================
+FEM Accuracy Benchmark - Realistic Training Distribution
+==========================================
+Job ID: 19309948
+Node: d1cmp001
+Date: Fri Oct 17 01:02:50 EDT 2025
+==========================================
+Testing FEM on same problem types as training:
+  - Single frequency modes
+  - Pairs of frequencies
+  - Superpositions (3-5 modes)
+Resolutions: 92×92, 256×256
+==========================================
+[2025-10-17 01:02:58] ================================================================================
+[2025-10-17 01:02:58] FEM ACCURACY BENCHMARK - REALISTIC TRAINING DISTRIBUTION
+[2025-10-17 01:02:58] ================================================================================
+[2025-10-17 01:02:58] Resolutions: [92, 256]
+[2025-10-17 01:02:58] Number of tests: 5
+[2025-10-17 01:02:58] Frequency range: [1, 10]
+[2025-10-17 01:02:58] Sample types: single, pair, superposition
+[2025-10-17 01:02:58] 
+[2025-10-17 01:02:58] Benchmarking FEM on realistic training distribution
+[2025-10-17 01:02:58] Resolutions: [92, 256]
+[2025-10-17 01:02:58] Sample types: ['single', 'pair', 'superposition']
+[2025-10-17 01:02:58] Number of tests: 5
+[2025-10-17 01:02:58] 
+Testing FEM at 92×92 resolution...
+[2025-10-17 01:03:09]   Pair           : n= 3, MSE=5.65e-08±3.91e-08, L∞=5.14e-04±2.00e-04
+[2025-10-17 01:03:09]   Superposition  : n= 2, MSE=1.00e-07±7.90e-08, L∞=7.82e-04±3.20e-04
+[2025-10-17 01:03:09]   Overall        : MSE=7.40e-08±6.22e-08, L∞=6.21e-04±2.87e-04, RelL2=0.6108±0.0595
+[2025-10-17 01:03:09] 
+Testing FEM at 256×256 resolution...
+[2025-10-17 01:04:31]   Single         : n= 3, MSE=2.73e-08±2.48e-08, L∞=3.10e-04±1.46e-04
+[2025-10-17 01:04:31]   Pair           : n= 1, MSE=2.31e-08±0.00e+00, L∞=3.89e-04±0.00e+00
+[2025-10-17 01:04:31]   Superposition  : n= 1, MSE=2.50e-08±0.00e+00, L∞=4.11e-04±0.00e+00
+[2025-10-17 01:04:31]   Overall        : MSE=2.60e-08±1.93e-08, L∞=3.46e-04±1.22e-04, RelL2=0.6438±0.1036
+[2025-10-17 01:04:31] 
+Computing statistics...
+[2025-10-17 01:04:31] Saved results to fem_benchmark_realistic/fem_realistic_results.json
+[2025-10-17 01:04:32] Saved comparison plot to fem_benchmark_realistic/fem_realistic_comparison.png
+[2025-10-17 01:04:32] 
+================================================================================
+[2025-10-17 01:04:32] BENCHMARK COMPLETE - SUMMARY
+[2025-10-17 01:04:32] ================================================================================
+[2025-10-17 01:04:32] 
+92×92 Resolution - Overall:
+[2025-10-17 01:04:32]   MSE: 7.40e-08 ± 6.22e-08
+[2025-10-17 01:04:32]   L∞:  6.21e-04 ± 2.87e-04
+[2025-10-17 01:04:32] 
+  By Sample Type:
+[2025-10-17 01:04:32]     Pair           : MSE=5.65e-08±3.91e-08 (n=3)
+[2025-10-17 01:04:32]     Superposition  : MSE=1.00e-07±7.90e-08 (n=2)
+[2025-10-17 01:04:32] 
+256×256 Resolution - Overall:
+[2025-10-17 01:04:32]   MSE: 2.60e-08 ± 1.93e-08
+[2025-10-17 01:04:32]   L∞:  3.46e-04 ± 1.22e-04
+[2025-10-17 01:04:32] 
+  By Sample Type:
+[2025-10-17 01:04:32]     Single         : MSE=2.73e-08±2.48e-08 (n=3)
+[2025-10-17 01:04:32]     Pair           : MSE=2.31e-08±0.00e+00 (n=1)
+[2025-10-17 01:04:32]     Superposition  : MSE=2.50e-08±0.00e+00 (n=1)
+[2025-10-17 01:04:32] 
+================================================================================
+==========================================
+Benchmark completed at Fri Oct 17 01:04:34 EDT 2025
+Results saved to: fem_benchmark_realistic/
+==========================================

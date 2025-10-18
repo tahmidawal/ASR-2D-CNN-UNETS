@@ -1,0 +1,71 @@
+# Baseline configuration for 2D Poisson super-resolution
+# Target: 92x92 → 256x256 with accuracy < 1e-8 MSE
+
+train_dataset:
+  dataset:
+    name: poisson2d-sr-online
+    args:
+      num_samples: 20000  # Doubled for better training
+      hr_resolution: 256
+      lr_resolution: 92
+      freq_range: [1, 10]
+      sample_types: ['single', 'pair', 'superposition']
+      downsample_method: bilinear
+      use_antialias: false
+      seed: 42
+  batch_size: 16  # Increased for A100 GPU
+
+val_dataset:
+  dataset:
+    name: poisson2d-sr-online-fixed
+    args:
+      num_samples: 2000  # Doubled validation set
+      hr_resolution: 256
+      lr_resolution: 92
+      freq_range: [1, 10]
+      sample_types: ['single', 'pair', 'superposition']
+      downsample_method: bilinear
+      seed: 123456
+  batch_size: 16  # Match training batch size
+
+model:
+  name: sr-unet-direct
+  args:
+    in_channels: 1
+    out_channels: 1
+    base_channels: 64  # Increased for harder task
+    num_levels: 5
+    kernel_size: 3
+    padding_mode: reflect
+    lr_size: 92
+    hr_size: 256
+    initial_upsample: bilinear
+
+optimizer:
+  name: adam
+  args:
+    lr: 1.0e-3
+
+# Loss configuration
+loss_weights:
+  mse: 1.0  # Primary loss
+
+# Training settings
+epoch_max: 300
+epoch_val: 1
+epoch_vis: 10
+early_stopping_patience: 50
+
+# Learning rate scheduler
+reduce_lr_on_plateau:
+  mode: min
+  factor: 0.5
+  patience: 20
+  threshold: 1.0e-7  # Stricter for high accuracy
+  min_lr: 1.0e-7
+  cooldown: 5
+  verbose: true
+
+grad_clip: 1.0
+use_double_precision: false
+seed: 42

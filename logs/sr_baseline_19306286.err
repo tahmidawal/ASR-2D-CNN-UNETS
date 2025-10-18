@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/cluster/home/tawal01/ASR/20256-10-16-ASR/train_poisson2d_sr.py", line 24, in <module>
+    import datasets
+  File "/cluster/home/tawal01/ASR/20256-10-16-ASR/datasets/__init__.py", line 5, in <module>
+    from .poisson2d_sr_dataset import *
+  File "/cluster/home/tawal01/ASR/20256-10-16-ASR/datasets/poisson2d_sr_dataset.py", line 17, in <module>
+    from datasets import register
+ImportError: cannot import name 'register' from partially initialized module 'datasets' (most likely due to a circular import) (/cluster/home/tawal01/ASR/20256-10-16-ASR/datasets/__init__.py)
+Traceback (most recent call last):
+  File "/cluster/home/tawal01/ASR/20256-10-16-ASR/eval_poisson2d_sr.py", line 19, in <module>
+    import datasets
+  File "/cluster/home/tawal01/ASR/20256-10-16-ASR/datasets/__init__.py", line 5, in <module>
+    from .poisson2d_sr_dataset import *
+  File "/cluster/home/tawal01/ASR/20256-10-16-ASR/datasets/poisson2d_sr_dataset.py", line 17, in <module>
+    from datasets import register
+ImportError: cannot import name 'register' from partially initialized module 'datasets' (most likely due to a circular import) (/cluster/home/tawal01/ASR/20256-10-16-ASR/datasets/__init__.py)
+Traceback (most recent call last):
+  File "/cluster/home/tawal01/ASR/20256-10-16-ASR/test_sr_accuracy.py", line 21, in <module>
+    import models
+  File "/cluster/home/tawal01/ASR/20256-10-16-ASR/models/__init__.py", line 5, in <module>
+    from .poisson2d_sr_models import *
+  File "/cluster/home/tawal01/ASR/20256-10-16-ASR/models/poisson2d_sr_models.py", line 11, in <module>
+    from models import register
+ImportError: cannot import name 'register' from partially initialized module 'models' (most likely due to a circular import) (/cluster/home/tawal01/ASR/20256-10-16-ASR/models/__init__.py)

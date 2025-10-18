@@ -1,0 +1,71 @@
+# Progressive upsampling configuration for 2D Poisson super-resolution
+# Uses gradual upsampling through decoder levels
+
+train_dataset:
+  dataset:
+    name: poisson2d-sr-online
+    args:
+      num_samples: 10000
+      hr_resolution: 256
+      lr_resolution: 92
+      freq_range: [1, 10]
+      sample_types: ['single', 'pair', 'superposition']
+      downsample_method: bilinear
+      use_antialias: false
+      seed: 42
+  batch_size: 8
+
+val_dataset:
+  dataset:
+    name: poisson2d-sr-online-fixed
+    args:
+      num_samples: 1000
+      hr_resolution: 256
+      lr_resolution: 92
+      freq_range: [1, 10]
+      sample_types: ['single', 'pair', 'superposition']
+      downsample_method: bilinear
+      seed: 123456
+  batch_size: 8
+
+model:
+  name: sr-unet-progressive
+  args:
+    in_channels: 1
+    out_channels: 1
+    base_channels: 64
+    num_levels: 4  # Each level gradually upsamples
+    kernel_size: 3
+    padding_mode: reflect
+    lr_size: 92
+    hr_size: 256
+
+optimizer:
+  name: adam
+  args:
+    lr: 1.0e-3
+
+# Loss configuration
+loss_weights:
+  mse: 1.0
+  gradient: 0.1  # Preserve edges
+
+# Training settings
+epoch_max: 400  # Longer training for progressive approach
+epoch_val: 1
+epoch_vis: 10
+early_stopping_patience: 60
+
+# Learning rate scheduler
+reduce_lr_on_plateau:
+  mode: min
+  factor: 0.5
+  patience: 25
+  threshold: 1.0e-7
+  min_lr: 1.0e-7
+  cooldown: 5
+  verbose: true
+
+grad_clip: 1.0
+use_double_precision: false
+seed: 42

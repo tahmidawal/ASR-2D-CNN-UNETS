@@ -1,0 +1,107 @@
+==========================================
+FEM HR (256×256) vs FEM LR (92×92) + SR Model Comparison
+==========================================
+Job ID: 19324441
+Node: s1cmp004
+Date: Fri Oct 17 04:43:35 EDT 2025
+GPU: 0
+==========================================
+Comparing two approaches:
+  METHOD 1: FEM solved directly at 256×256
+  METHOD 2: FEM solved at 92×92, then upsampled with SR model
+
+Goal: Determine which approach is more accurate
+==========================================
+[2025-10-17 04:43:38] Loading SR model from: save/sr_baseline/epoch-best.pth
+[2025-10-17 04:43:39] Model: SuperResUNetDirect
+[2025-10-17 04:43:39] Parameters: 20.55M
+[2025-10-17 04:43:39] 
+[2025-10-17 04:43:39] ================================================================================
+[2025-10-17 04:43:39] FEM HR (256x256) vs FEM LR (92x92) + SR Model Comparison
+[2025-10-17 04:43:39] ================================================================================
+[2025-10-17 04:43:39] Number of tests: 20
+[2025-10-17 04:43:39] Sample types: ['single', 'pair', 'superposition']
+[2025-10-17 04:43:39] 
+[2025-10-17 04:44:03] Saved comparison visualization to fem_vs_sr_comparison/comparison_000_superposition.png
+[2025-10-17 04:44:27] Saved comparison visualization to fem_vs_sr_comparison/comparison_001_pair.png
+[2025-10-17 04:44:51] Saved comparison visualization to fem_vs_sr_comparison/comparison_002_superposition.png
+[2025-10-17 04:45:15] Saved comparison visualization to fem_vs_sr_comparison/comparison_003_pair.png
+[2025-10-17 04:45:38] Saved comparison visualization to fem_vs_sr_comparison/comparison_004_pair.png
+[2025-10-17 04:46:02] Saved comparison visualization to fem_vs_sr_comparison/comparison_005_single.png
+[2025-10-17 04:46:26] Saved comparison visualization to fem_vs_sr_comparison/comparison_006_single.png
+[2025-10-17 04:46:50] Saved comparison visualization to fem_vs_sr_comparison/comparison_007_pair.png
+[2025-10-17 04:47:14] Saved comparison visualization to fem_vs_sr_comparison/comparison_008_superposition.png
+[2025-10-17 04:47:38] Saved comparison visualization to fem_vs_sr_comparison/comparison_009_single.png
+[2025-10-17 04:48:02] Saved comparison visualization to fem_vs_sr_comparison/comparison_010_single.png
+[2025-10-17 04:48:26] Saved comparison visualization to fem_vs_sr_comparison/comparison_011_superposition.png
+[2025-10-17 04:48:50] Saved comparison visualization to fem_vs_sr_comparison/comparison_012_pair.png
+[2025-10-17 04:49:14] Saved comparison visualization to fem_vs_sr_comparison/comparison_013_pair.png
+[2025-10-17 04:49:38] Saved comparison visualization to fem_vs_sr_comparison/comparison_014_single.png
+[2025-10-17 04:50:02] Saved comparison visualization to fem_vs_sr_comparison/comparison_015_single.png
+[2025-10-17 04:50:26] Saved comparison visualization to fem_vs_sr_comparison/comparison_016_superposition.png
+[2025-10-17 04:50:49] Saved comparison visualization to fem_vs_sr_comparison/comparison_017_single.png
+[2025-10-17 04:51:13] Saved comparison visualization to fem_vs_sr_comparison/comparison_018_pair.png
+[2025-10-17 04:51:37] Saved comparison visualization to fem_vs_sr_comparison/comparison_019_superposition.png
+[2025-10-17 04:51:37] 
+================================================================================
+[2025-10-17 04:51:37] STATISTICS ACROSS ALL TESTS
+[2025-10-17 04:51:37] ================================================================================
+[2025-10-17 04:51:37] 
+HR FEM (256×256):
+[2025-10-17 04:51:37]   MSE         : 8.55e-08 ± 1.57e-07 (min=8.04e-10, max=6.39e-07)
+[2025-10-17 04:51:37]   MAE         : 1.70e-04 ± 1.60e-04 (min=2.34e-05, max=6.22e-04)
+[2025-10-17 04:51:37]   L_INF       : 5.02e-04 ± 4.95e-04 (min=6.80e-05, max=2.08e-03)
+[2025-10-17 04:51:37]   RELATIVE_L2 : 6.67e-01 ± 1.00e-01 (min=5.18e-01, max=8.23e-01)
+[2025-10-17 04:51:37] 
+LR FEM (92×92) + SR Model:
+[2025-10-17 04:51:37]   MSE         : 7.57e-08 ± 1.39e-07 (min=1.69e-09, max=5.67e-07)
+[2025-10-17 04:51:37]   MAE         : 1.64e-04 ± 1.50e-04 (min=3.40e-05, max=5.97e-04)
+[2025-10-17 04:51:37]   L_INF       : 5.15e-04 ± 4.83e-04 (min=1.02e-04, max=2.14e-03)
+[2025-10-17 04:51:37]   RELATIVE_L2 : 6.78e-01 ± 1.41e-01 (min=4.59e-01, max=1.04e+00)
+[2025-10-17 04:51:37] 
+LR FEM (92×92) + Bilinear:
+[2025-10-17 04:51:37]   MSE         : 8.68e-08 ± 1.58e-07 (min=8.66e-10, max=6.45e-07)
+[2025-10-17 04:51:37]   MAE         : 1.73e-04 ± 1.60e-04 (min=2.43e-05, max=6.27e-04)
+[2025-10-17 04:51:37]   L_INF       : 5.15e-04 ± 4.94e-04 (min=7.28e-05, max=2.08e-03)
+[2025-10-17 04:51:37]   RELATIVE_L2 : 6.82e-01 ± 9.83e-02 (min=5.30e-01, max=8.32e-01)
+[2025-10-17 04:51:37] 
+================================================================================
+[2025-10-17 04:51:37] IMPROVEMENT ANALYSIS
+[2025-10-17 04:51:37] ================================================================================
+[2025-10-17 04:51:37] 
+MSE:
+[2025-10-17 04:51:37]   LR FEM + SR vs HR FEM:       +11.40% (positive = SR better)
+[2025-10-17 04:51:37]   LR FEM + Bilinear vs HR FEM: -1.55%
+[2025-10-17 04:51:37]   LR FEM + SR wins: 12/20 cases (60.0%)
+[2025-10-17 04:51:37] 
+MAE:
+[2025-10-17 04:51:37]   LR FEM + SR vs HR FEM:       +3.48% (positive = SR better)
+[2025-10-17 04:51:37]   LR FEM + Bilinear vs HR FEM: -1.45%
+[2025-10-17 04:51:37]   LR FEM + SR wins: 12/20 cases (60.0%)
+[2025-10-17 04:51:37] 
+L_INF:
+[2025-10-17 04:51:37]   LR FEM + SR vs HR FEM:       -2.69% (positive = SR better)
+[2025-10-17 04:51:37]   LR FEM + Bilinear vs HR FEM: -2.63%
+[2025-10-17 04:51:37]   LR FEM + SR wins: 5/20 cases (25.0%)
+[2025-10-17 04:51:37] 
+RELATIVE_L2:
+[2025-10-17 04:51:37]   LR FEM + SR vs HR FEM:       -1.60% (positive = SR better)
+[2025-10-17 04:51:37]   LR FEM + Bilinear vs HR FEM: -2.25%
+[2025-10-17 04:51:37]   LR FEM + SR wins: 12/20 cases (60.0%)
+[2025-10-17 04:51:37] 
+================================================================================
+[2025-10-17 04:51:37] OVERALL CONCLUSION
+[2025-10-17 04:51:37] ================================================================================
+[2025-10-17 04:51:37] 
+Win rate for LR FEM + SR: 51.2%
+[2025-10-17 04:51:37] 
+Conclusion: LR FEM (92×92) + SR Model is SLIGHTLY BETTER
+[2025-10-17 04:51:37] ================================================================================
+[2025-10-17 04:51:37] 
+Saved detailed results to fem_vs_sr_comparison/comparison_results.json
+[2025-10-17 04:51:37] 
+Comparison complete!
+==========================================
+Comparison completed at Fri Oct 17 04:51:38 EDT 2025
+Results saved to: fem_vs_sr_comparison/
+==========================================

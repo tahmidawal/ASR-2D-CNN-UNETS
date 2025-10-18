@@ -1,0 +1,26 @@
+==========================================
+Starting Super-Resolution Training (Baseline)
+==========================================
+Job ID: 19306286
+Node: s1cmp005
+GPU: NVIDIA A100 80GB PCIe
+Date: Thu Oct 16 23:54:36 EDT 2025
+==========================================
+Configuration:
+  Model: sr-unet-direct
+  Resolution: 92x92 → 256x256
+  Target accuracy: < 1e-8 MSE
+==========================================
+==========================================
+Training completed at Thu Oct 16 23:54:41 EDT 2025
+Results saved to: save/sr_baseline/
+==========================================
+Running evaluation on best model...
+==========================================
+Evaluation completed
+Results saved to: results/sr_baseline/
+==========================================
+Running accuracy test against FEM...
+==========================================
+All tasks completed successfully!
+Final results in: test_results/sr_baseline/

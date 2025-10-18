@@ -1,0 +1,41 @@
+==========================================
+Starting Super-Resolution Training (Baseline)
+==========================================
+Job ID: 19307068
+Node: p1cmp073
+GPU: Tesla P100-PCIE-16GB
+Date: Fri Oct 17 00:09:25 EDT 2025
+==========================================
+Configuration:
+  Model: sr-unet-direct
+  Resolution: 92x92 → 256x256
+  Target accuracy: < 1e-8 MSE
+==========================================
+[2025-10-17 00:09:31] Model: #params=20.55M
+[2025-10-17 00:09:31] Starting training...
+[2025-10-17 00:09:31] train dataset: size=10000
+[2025-10-17 00:09:31]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:09:31]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:09:31]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:09:31]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:09:31] val dataset: size=1000
+[2025-10-17 00:09:31]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:09:31]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:09:31]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:09:31]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:14:55] Epoch 1/300 - Train (323.3s)
+  Train - total_loss: 0.0006 | mse: 5.82e-04 | mae: 3.64e-03 | l_inf: 5.97e-02 | rel_L2: 23.0622 | loss_mse: 0.0006
+[2025-10-17 00:15:06]   Val (11.0s)
+  Val - mse: 1.57e-05 | mae: 2.89e-03 | l_inf: 2.00e-02 | rel_L2: 19.4130
+[2025-10-17 00:15:06]   New best model! MSE: 1.57e-05
+[2025-10-17 00:15:08] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:15:08] train dataset: size=10000
+[2025-10-17 00:15:08]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:15:08]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:15:08]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:15:08]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:15:08] val dataset: size=1000
+[2025-10-17 00:15:08]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:15:08]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:15:08]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:15:08]   hr_source: shape=(1, 256, 256)

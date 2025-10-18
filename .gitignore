@@ -1,0 +1,46 @@
+# Large model files that exceed GitHub's 100MB limit
+save/*/epoch-best.pth
+save/*/epoch-last.pth
+save/*/history.npy
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Log files
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large result files
+results/
+test_results/
+fem_benchmark/
+fem_benchmark_realistic/
+fem_vs_sr_comparison/
+
+# Generated images and plots
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# JSON result files
+*.json

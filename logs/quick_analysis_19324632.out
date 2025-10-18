@@ -1,0 +1,80 @@
+Running quick FEM analysis...
+================================================================================
+FEM BENCHMARK RESULTS ANALYSIS
+================================================================================
+
+Comparing FEM accuracy at different resolutions:
+  - 92×92 resolution (Low Resolution)
+  - 256×256 resolution (High Resolution)
+
+================================================================================
+
+OVERALL STATISTICS:
+--------------------------------------------------------------------------------
+
+MSE (Mean Squared Error):
+  92×92:   9.6680e-08
+  256×256: 8.9498e-08
+  Ratio (92/256): 1.080x
+  → 256×256 is 7.43% better (lower error)
+
+MAE (Mean Absolute Error):
+  92×92:   1.6650e-04
+  256×256: 1.5621e-04
+  Ratio (92/256): 1.066x
+  → 256×256 is 6.18% better (lower error)
+
+L∞ (Maximum Error):
+  92×92:   4.9282e-04
+  256×256: 4.4697e-04
+  Ratio (92/256): 1.103x
+  → 256×256 is 9.30% better (lower error)
+
+Relative L2:
+  92×92:   6.8361e-01
+  256×256: 6.8361e-01
+  Ratio (92/256): 1.000x
+  → 256×256 is 0.00% better (lower error)
+
+================================================================================
+ANALYSIS BY SAMPLE TYPE:
+--------------------------------------------------------------------------------
+
+SINGLE:
+  MSE 92×92:   4.6259e-08
+  MSE 256×256: 4.2191e-08
+  Ratio: 1.096x
+  → 256×256 is 8.79% better
+
+PAIR:
+  MSE 92×92:   2.5164e-08
+  MSE 256×256: 9.1112e-09
+  Ratio: 2.762x
+  → 256×256 is 63.79% better
+
+SUPERPOSITION:
+  MSE 92×92:   1.8638e-07
+  MSE 256×256: 1.8925e-07
+  Ratio: 0.985x
+  → 92×92 is 1.54% better
+
+================================================================================
+KEY INSIGHTS:
+--------------------------------------------------------------------------------
+
+1. Direct FEM at 256×256 vs 92×92:
+   - Average MSE improvement: 7.43%
+   - Average MAE improvement: 6.18%
+   - Average L∞ improvement: 9.30%
+
+2. CONCLUSION: 256×256 FEM is slightly better (~7.6% improvement)
+   The gap is small - SR model may be able to close it!
+
+3. Next Step: Compare 92×92 FEM + SR model vs direct 256×256 FEM
+   This comparison is currently running in the submitted job.
+
+================================================================================
+
+Visualization saved to: fem_resolution_comparison.png
+================================================================================
+Analysis complete!

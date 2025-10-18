@@ -1,0 +1,1182 @@
+==========================================
+Starting Super-Resolution Training (Baseline)
+==========================================
+Job ID: 19307713
+Node: s1cmp005
+GPU: NVIDIA A100 80GB PCIe
+Date: Fri Oct 17 00:21:09 EDT 2025
+==========================================
+Configuration:
+  Model: sr-unet-direct
+  Resolution: 92x92 → 256x256
+  Target accuracy: < 1e-8 MSE
+==========================================
+[2025-10-17 00:21:14] Model: #params=20.55M
+[2025-10-17 00:21:14] Starting training...
+[2025-10-17 00:21:14] train dataset: size=20000
+[2025-10-17 00:21:14]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:21:14]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:21:14]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:21:14]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:21:14] val dataset: size=2000
+[2025-10-17 00:21:14]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:21:14]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:21:14]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:21:14]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:23:44] Epoch 1/300 - Train (149.8s)
+  Train - total_loss: 0.0005 | mse: 5.10e-04 | mae: 3.10e-03 | l_inf: 6.34e-02 | rel_L2: 17.0679 | loss_mse: 0.0005
+[2025-10-17 00:23:49]   Val (4.9s)
+  Val - mse: 7.28e-06 | mae: 2.21e-03 | l_inf: 2.08e-02 | rel_L2: 13.9825
+[2025-10-17 00:23:49]   New best model! MSE: 7.28e-06
+[2025-10-17 00:23:51] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:23:51] train dataset: size=20000
+[2025-10-17 00:23:51]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:23:51]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:23:51]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:23:51]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:23:51] val dataset: size=2000
+[2025-10-17 00:23:51]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:23:51]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:23:51]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:23:51]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:26:20] Epoch 2/300 - Train (148.8s)
+  Train - total_loss: 0.0000 | mse: 6.28e-06 | mae: 1.35e-03 | l_inf: 2.91e-02 | rel_L2: 7.3449 | loss_mse: 0.0000
+[2025-10-17 00:26:25]   Val (4.9s)
+  Val - mse: 5.24e-06 | mae: 1.23e-03 | l_inf: 3.06e-02 | rel_L2: 6.8409
+[2025-10-17 00:26:25]   New best model! MSE: 5.24e-06
+[2025-10-17 00:26:27] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:26:27] train dataset: size=20000
+[2025-10-17 00:26:27]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:26:27]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:26:27]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:26:27]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:26:27] val dataset: size=2000
+[2025-10-17 00:26:27]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:26:27]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:26:27]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:26:27]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:28:55] Epoch 3/300 - Train (148.8s)
+  Train - total_loss: 0.0000 | mse: 6.21e-06 | mae: 1.23e-03 | l_inf: 2.65e-02 | rel_L2: 6.4809 | loss_mse: 0.0000
+[2025-10-17 00:29:00]   Val (4.9s)
+  Val - mse: 1.75e-05 | mae: 1.16e-03 | l_inf: 4.46e-02 | rel_L2: 3.9577
+[2025-10-17 00:29:02] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:29:02] train dataset: size=20000
+[2025-10-17 00:29:02]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:29:02]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:29:02]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:29:02]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:29:02] val dataset: size=2000
+[2025-10-17 00:29:02]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:29:02]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:29:02]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:29:02]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:31:31] Epoch 4/300 - Train (148.9s)
+  Train - total_loss: 0.0000 | mse: 4.14e-06 | mae: 9.82e-04 | l_inf: 2.38e-02 | rel_L2: 5.0776 | loss_mse: 0.0000
+[2025-10-17 00:31:36]   Val (4.9s)
+  Val - mse: 7.60e-06 | mae: 1.84e-03 | l_inf: 2.71e-02 | rel_L2: 10.3750
+[2025-10-17 00:31:37] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:31:37] train dataset: size=20000
+[2025-10-17 00:31:37]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:31:37]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:31:37]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:31:37]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:31:37] val dataset: size=2000
+[2025-10-17 00:31:37]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:31:37]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:31:37]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:31:37]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:34:06] Epoch 5/300 - Train (149.1s)
+  Train - total_loss: 0.0000 | mse: 5.41e-06 | mae: 1.10e-03 | l_inf: 2.26e-02 | rel_L2: 5.8038 | loss_mse: 0.0000
+[2025-10-17 00:34:11]   Val (4.9s)
+  Val - mse: 1.43e-06 | mae: 4.29e-04 | l_inf: 8.97e-03 | rel_L2: 1.5305
+[2025-10-17 00:34:11]   New best model! MSE: 1.43e-06
+[2025-10-17 00:34:13] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:34:13] train dataset: size=20000
+[2025-10-17 00:34:13]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:34:13]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:34:13]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:34:13]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:34:13] val dataset: size=2000
+[2025-10-17 00:34:13]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:34:13]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:34:13]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:34:13]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:36:42] Epoch 6/300 - Train (148.9s)
+  Train - total_loss: 0.0000 | mse: 2.64e-06 | mae: 5.85e-04 | l_inf: 1.80e-02 | rel_L2: 2.5594 | loss_mse: 0.0000
+[2025-10-17 00:36:47]   Val (4.9s)
+  Val - mse: 3.31e-06 | mae: 4.15e-04 | l_inf: 1.41e-02 | rel_L2: 1.1166
+[2025-10-17 00:36:48] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:36:48] train dataset: size=20000
+[2025-10-17 00:36:48]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:36:48]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:36:48]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:36:48]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:36:48] val dataset: size=2000
+[2025-10-17 00:36:48]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:36:48]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:36:48]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:36:48]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:39:17] Epoch 7/300 - Train (149.0s)
+  Train - total_loss: 0.0000 | mse: 2.35e-06 | mae: 5.35e-04 | l_inf: 1.65e-02 | rel_L2: 2.4179 | loss_mse: 0.0000
+[2025-10-17 00:39:22]   Val (4.9s)
+  Val - mse: 4.08e-06 | mae: 1.77e-03 | l_inf: 1.42e-02 | rel_L2: 10.8316
+[2025-10-17 00:39:24] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:39:24] train dataset: size=20000
+[2025-10-17 00:39:24]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:39:24]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:39:24]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:39:24]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:39:24] val dataset: size=2000
+[2025-10-17 00:39:24]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:39:24]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:39:24]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:39:24]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:41:52] Epoch 8/300 - Train (148.5s)
+  Train - total_loss: 0.0000 | mse: 7.91e-06 | mae: 8.91e-04 | l_inf: 1.78e-02 | rel_L2: 4.6633 | loss_mse: 0.0000
+[2025-10-17 00:41:57]   Val (4.9s)
+  Val - mse: 1.22e-06 | mae: 7.51e-04 | l_inf: 8.03e-03 | rel_L2: 4.2067
+[2025-10-17 00:41:57]   New best model! MSE: 1.22e-06
+[2025-10-17 00:41:59] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:41:59] train dataset: size=20000
+[2025-10-17 00:41:59]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:41:59]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:41:59]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:41:59]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:41:59] val dataset: size=2000
+[2025-10-17 00:41:59]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:41:59]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:41:59]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:41:59]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:44:28] Epoch 9/300 - Train (148.7s)
+  Train - total_loss: 0.0000 | mse: 1.31e-06 | mae: 5.45e-04 | l_inf: 1.08e-02 | rel_L2: 2.9405 | loss_mse: 0.0000
+[2025-10-17 00:44:33]   Val (4.8s)
+  Val - mse: 2.51e-06 | mae: 1.22e-03 | l_inf: 8.29e-03 | rel_L2: 7.1500
+[2025-10-17 00:44:35] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:44:35] train dataset: size=20000
+[2025-10-17 00:44:35]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:44:35]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:44:35]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:44:35]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:44:35] val dataset: size=2000
+[2025-10-17 00:44:35]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:44:35]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:44:35]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:44:35]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:47:04] Epoch 10/300 - Train (149.0s)
+  Train - total_loss: 0.0000 | mse: 1.19e-06 | mae: 4.25e-04 | l_inf: 1.19e-02 | rel_L2: 2.0809 | loss_mse: 0.0000
+[2025-10-17 00:47:08]   Val (4.9s)
+  Val - mse: 3.43e-07 | mae: 2.74e-04 | l_inf: 5.07e-03 | rel_L2: 1.4502
+[2025-10-17 00:47:08]   New best model! MSE: 3.43e-07
+[2025-10-17 00:47:12] Saved visualization to save/sr_baseline/predictions_epoch_0010.png
+[2025-10-17 00:47:13] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:47:13] train dataset: size=20000
+[2025-10-17 00:47:13]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:47:13]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:47:13]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:47:13]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:47:13] val dataset: size=2000
+[2025-10-17 00:47:13]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:47:13]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:47:13]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:47:13]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:49:42] Epoch 11/300 - Train (149.0s)
+  Train - total_loss: 0.0000 | mse: 2.22e-06 | mae: 5.38e-04 | l_inf: 1.50e-02 | rel_L2: 2.6635 | loss_mse: 0.0000
+[2025-10-17 00:49:47]   Val (4.9s)
+  Val - mse: 1.34e-06 | mae: 2.74e-04 | l_inf: 8.26e-03 | rel_L2: 0.7775
+[2025-10-17 00:49:49] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:49:49] train dataset: size=20000
+[2025-10-17 00:49:49]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:49:49]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:49:49]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:49:49]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:49:49] val dataset: size=2000
+[2025-10-17 00:49:49]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:49:49]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:49:49]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:49:49]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:52:17] Epoch 12/300 - Train (148.6s)
+  Train - total_loss: 0.0000 | mse: 6.08e-06 | mae: 7.85e-04 | l_inf: 1.48e-02 | rel_L2: 4.2421 | loss_mse: 0.0000
+[2025-10-17 00:52:22]   Val (4.9s)
+  Val - mse: 7.04e-07 | mae: 2.94e-04 | l_inf: 6.72e-03 | rel_L2: 1.4343
+[2025-10-17 00:52:24] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:52:24] train dataset: size=20000
+[2025-10-17 00:52:24]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:52:24]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:52:24]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:52:24]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:52:24] val dataset: size=2000
+[2025-10-17 00:52:24]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:52:24]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:52:24]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:52:24]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:54:52] Epoch 13/300 - Train (148.5s)
+  Train - total_loss: 0.0000 | mse: 5.67e-07 | mae: 2.03e-04 | l_inf: 9.67e-03 | rel_L2: 0.8181 | loss_mse: 0.0000
+[2025-10-17 00:54:57]   Val (4.8s)
+  Val - mse: 1.52e-06 | mae: 2.27e-04 | l_inf: 1.06e-02 | rel_L2: 0.6864
+[2025-10-17 00:54:59] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:54:59] train dataset: size=20000
+[2025-10-17 00:54:59]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:54:59]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:54:59]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:54:59]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:54:59] val dataset: size=2000
+[2025-10-17 00:54:59]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:54:59]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:54:59]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:54:59]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:57:27] Epoch 14/300 - Train (148.4s)
+  Train - total_loss: 0.0000 | mse: 5.32e-07 | mae: 2.11e-04 | l_inf: 8.95e-03 | rel_L2: 0.9498 | loss_mse: 0.0000
+[2025-10-17 00:57:32]   Val (4.9s)
+  Val - mse: 2.34e-07 | mae: 3.68e-04 | l_inf: 3.03e-03 | rel_L2: 2.3432
+[2025-10-17 00:57:32]   New best model! MSE: 2.34e-07
+[2025-10-17 00:57:34] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 00:57:34] train dataset: size=20000
+[2025-10-17 00:57:34]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:57:34]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:57:34]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:57:34]   hr_source: shape=(1, 256, 256)
+[2025-10-17 00:57:34] val dataset: size=2000
+[2025-10-17 00:57:34]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 00:57:34]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 00:57:34]   lr_source: shape=(1, 92, 92)
+[2025-10-17 00:57:34]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:00:03] Epoch 15/300 - Train (149.1s)
+  Train - total_loss: 0.0000 | mse: 1.78e-06 | mae: 5.15e-04 | l_inf: 1.45e-02 | rel_L2: 2.7832 | loss_mse: 0.0000
+[2025-10-17 01:00:08]   Val (4.9s)
+  Val - mse: 9.97e-08 | mae: 3.03e-04 | l_inf: 1.66e-03 | rel_L2: 1.8711
+[2025-10-17 01:00:08]   New best model! MSE: 9.97e-08
+[2025-10-17 01:00:10] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 01:00:10] train dataset: size=20000
+[2025-10-17 01:00:10]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 01:00:10]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 01:00:10]   lr_source: shape=(1, 92, 92)
+[2025-10-17 01:00:10]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:00:10] val dataset: size=2000
+[2025-10-17 01:00:10]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 01:00:10]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 01:00:10]   lr_source: shape=(1, 92, 92)
+[2025-10-17 01:00:10]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:02:38] Epoch 16/300 - Train (148.5s)
+  Train - total_loss: 0.0000 | mse: 8.87e-07 | mae: 3.71e-04 | l_inf: 1.01e-02 | rel_L2: 2.0448 | loss_mse: 0.0000
+[2025-10-17 01:02:43]   Val (4.9s)
+  Val - mse: 1.70e-08 | mae: 6.00e-05 | l_inf: 1.48e-03 | rel_L2: 0.2582
+[2025-10-17 01:02:43]   New best model! MSE: 1.70e-08
+[2025-10-17 01:02:45] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 01:02:45] train dataset: size=20000
+[2025-10-17 01:02:45]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 01:02:45]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 01:02:45]   lr_source: shape=(1, 92, 92)
+[2025-10-17 01:02:45]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:02:45] val dataset: size=2000
+[2025-10-17 01:02:45]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 01:02:45]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 01:02:45]   lr_source: shape=(1, 92, 92)
+[2025-10-17 01:02:45]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:05:13] Epoch 17/300 - Train (148.2s)
+  Train - total_loss: 0.0000 | mse: 6.48e-06 | mae: 6.37e-04 | l_inf: 1.45e-02 | rel_L2: 3.6130 | loss_mse: 0.0000
+[2025-10-17 01:05:18]   Val (4.9s)
+  Val - mse: 5.58e-07 | mae: 2.02e-04 | l_inf: 5.90e-03 | rel_L2: 0.9478
+[2025-10-17 01:05:20] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 01:05:20] train dataset: size=20000
+[2025-10-17 01:05:20]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 01:05:20]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 01:05:20]   lr_source: shape=(1, 92, 92)
+[2025-10-17 01:05:20]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:05:20] val dataset: size=2000
+[2025-10-17 01:05:20]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 01:05:20]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 01:05:20]   lr_source: shape=(1, 92, 92)
+[2025-10-17 01:05:20]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:07:48] Epoch 18/300 - Train (148.3s)
+  Train - total_loss: 0.0000 | mse: 3.11e-07 | mae: 1.56e-04 | l_inf: 7.55e-03 | rel_L2: 0.6216 | loss_mse: 0.0000
+[2025-10-17 01:07:53]   Val (4.9s)
+  Val - mse: 2.67e-07 | mae: 1.13e-04 | l_inf: 4.25e-03 | rel_L2: 0.3293
+[2025-10-17 01:07:55] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 01:07:55] train dataset: size=20000
+[2025-10-17 01:07:55]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 01:07:55]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 01:07:55]   lr_source: shape=(1, 92, 92)
+[2025-10-17 01:07:55]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:07:55] val dataset: size=2000
+[2025-10-17 01:07:55]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 01:07:55]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 01:07:55]   lr_source: shape=(1, 92, 92)
+[2025-10-17 01:07:55]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:10:23] Epoch 19/300 - Train (147.9s)
+  Train - total_loss: 0.0000 | mse: 7.23e-07 | mae: 2.89e-04 | l_inf: 9.83e-03 | rel_L2: 1.3998 | loss_mse: 0.0000
+[2025-10-17 01:10:27]   Val (4.9s)
+  Val - mse: 2.66e-07 | mae: 2.09e-04 | l_inf: 4.00e-03 | rel_L2: 1.0272
+[2025-10-17 01:10:29] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 01:10:29] train dataset: size=20000
+[2025-10-17 01:10:29]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 01:10:29]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 01:10:29]   lr_source: shape=(1, 92, 92)
+[2025-10-17 01:10:29]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:10:29] val dataset: size=2000
+[2025-10-17 01:10:29]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 01:10:29]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 01:10:29]   lr_source: shape=(1, 92, 92)
+[2025-10-17 01:10:29]   hr_source: shape=(1, 256, 256)
+[2025-10-17 01:12:57] Epoch 20/300 - Train (148.1s)
+  Train - total_loss: 0.0000 | mse: 1.61e-06 | mae: 5.51e-04 | l_inf: 9.39e-03 | rel_L2: 3.3169 | loss_mse: 0.0000
+[2025-10-17 02:17:07]   Val (3850.2s)
+  Val - mse: 1.01e-07 | mae: 1.29e-04 | l_inf: 3.41e-03 | rel_L2: 0.7566 | fem_mse: 0.0000 | fem_l_inf: 0.0010
+[2025-10-17 02:17:10] Saved visualization to save/sr_baseline/predictions_epoch_0020.png
+[2025-10-17 02:17:12] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:17:12] train dataset: size=20000
+[2025-10-17 02:17:12]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:17:12]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:17:12]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:17:12]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:17:12] val dataset: size=2000
+[2025-10-17 02:17:12]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:17:12]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:17:12]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:17:12]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:19:39] Epoch 21/300 - Train (147.3s)
+  Train - total_loss: 0.0000 | mse: 3.98e-07 | mae: 1.73e-04 | l_inf: 7.87e-03 | rel_L2: 0.8111 | loss_mse: 0.0000
+[2025-10-17 02:19:44]   Val (4.9s)
+  Val - mse: 4.41e-08 | mae: 9.06e-05 | l_inf: 2.04e-03 | rel_L2: 0.5238
+[2025-10-17 02:19:45] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:19:45] train dataset: size=20000
+[2025-10-17 02:19:45]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:19:45]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:19:45]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:19:45]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:19:45] val dataset: size=2000
+[2025-10-17 02:19:45]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:19:45]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:19:45]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:19:45]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:22:13] Epoch 22/300 - Train (148.0s)
+  Train - total_loss: 0.0000 | mse: 5.21e-07 | mae: 3.38e-04 | l_inf: 8.41e-03 | rel_L2: 1.9716 | loss_mse: 0.0000
+[2025-10-17 02:22:18]   Val (4.9s)
+  Val - mse: 4.80e-06 | mae: 2.37e-04 | l_inf: 1.67e-02 | rel_L2: 0.4035
+[2025-10-17 02:22:20] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:22:20] train dataset: size=20000
+[2025-10-17 02:22:20]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:22:20]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:22:20]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:22:20]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:22:20] val dataset: size=2000
+[2025-10-17 02:22:20]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:22:20]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:22:20]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:22:20]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:24:48] Epoch 23/300 - Train (148.1s)
+  Train - total_loss: 0.0000 | mse: 1.10e-06 | mae: 4.66e-04 | l_inf: 1.02e-02 | rel_L2: 2.8090 | loss_mse: 0.0000
+[2025-10-17 02:24:53]   Val (4.9s)
+  Val - mse: 1.93e-07 | mae: 1.88e-04 | l_inf: 3.05e-03 | rel_L2: 0.8065
+[2025-10-17 02:24:55] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:24:55] train dataset: size=20000
+[2025-10-17 02:24:55]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:24:55]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:24:55]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:24:55]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:24:55] val dataset: size=2000
+[2025-10-17 02:24:55]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:24:55]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:24:55]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:24:55]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:27:23] Epoch 24/300 - Train (148.2s)
+  Train - total_loss: 0.0000 | mse: 4.37e-07 | mae: 1.85e-04 | l_inf: 9.64e-03 | rel_L2: 0.9094 | loss_mse: 0.0000
+[2025-10-17 02:27:28]   Val (4.9s)
+  Val - mse: 4.40e-07 | mae: 2.85e-04 | l_inf: 4.80e-03 | rel_L2: 1.4268
+[2025-10-17 02:27:29] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:27:29] train dataset: size=20000
+[2025-10-17 02:27:29]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:27:29]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:27:29]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:27:29]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:27:29] val dataset: size=2000
+[2025-10-17 02:27:29]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:27:29]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:27:29]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:27:29]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:29:58] Epoch 25/300 - Train (148.4s)
+  Train - total_loss: 0.0000 | mse: 9.91e-07 | mae: 4.58e-04 | l_inf: 1.19e-02 | rel_L2: 2.6739 | loss_mse: 0.0000
+[2025-10-17 02:30:03]   Val (4.9s)
+  Val - mse: 5.47e-07 | mae: 1.57e-04 | l_inf: 6.96e-03 | rel_L2: 0.7998
+[2025-10-17 02:30:04] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:30:04] train dataset: size=20000
+[2025-10-17 02:30:04]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:30:04]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:30:04]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:30:04]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:30:04] val dataset: size=2000
+[2025-10-17 02:30:04]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:30:04]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:30:04]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:30:04]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:32:32] Epoch 26/300 - Train (148.2s)
+  Train - total_loss: 0.0000 | mse: 3.04e-07 | mae: 2.03e-04 | l_inf: 7.79e-03 | rel_L2: 1.0839 | loss_mse: 0.0000
+[2025-10-17 02:32:37]   Val (4.9s)
+  Val - mse: 1.85e-07 | mae: 2.89e-04 | l_inf: 3.27e-03 | rel_L2: 1.6553
+[2025-10-17 02:32:39] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:32:39] train dataset: size=20000
+[2025-10-17 02:32:39]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:32:39]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:32:39]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:32:39]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:32:39] val dataset: size=2000
+[2025-10-17 02:32:39]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:32:39]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:32:39]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:32:39]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:35:07] Epoch 27/300 - Train (148.1s)
+  Train - total_loss: 0.0000 | mse: 5.62e-07 | mae: 2.63e-04 | l_inf: 1.19e-02 | rel_L2: 1.4323 | loss_mse: 0.0000
+[2025-10-17 02:35:12]   Val (4.9s)
+  Val - mse: 5.49e-08 | mae: 6.21e-05 | l_inf: 2.45e-03 | rel_L2: 0.2550
+[2025-10-17 02:35:14] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:35:14] train dataset: size=20000
+[2025-10-17 02:35:14]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:35:14]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:35:14]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:35:14]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:35:14] val dataset: size=2000
+[2025-10-17 02:35:14]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:35:14]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:35:14]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:35:14]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:37:42] Epoch 28/300 - Train (148.0s)
+  Train - total_loss: 0.0000 | mse: 2.12e-06 | mae: 3.46e-04 | l_inf: 1.54e-02 | rel_L2: 1.8647 | loss_mse: 0.0000
+[2025-10-17 02:37:46]   Val (4.9s)
+  Val - mse: 2.29e-07 | mae: 1.48e-04 | l_inf: 4.21e-03 | rel_L2: 0.7098
+[2025-10-17 02:37:48] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:37:48] train dataset: size=20000
+[2025-10-17 02:37:48]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:37:48]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:37:48]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:37:48]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:37:48] val dataset: size=2000
+[2025-10-17 02:37:48]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:37:48]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:37:48]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:37:48]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:40:16] Epoch 29/300 - Train (148.3s)
+  Train - total_loss: 0.0000 | mse: 9.21e-07 | mae: 2.29e-04 | l_inf: 1.42e-02 | rel_L2: 1.1206 | loss_mse: 0.0000
+[2025-10-17 02:40:21]   Val (4.9s)
+  Val - mse: 1.65e-06 | mae: 2.10e-04 | l_inf: 9.59e-03 | rel_L2: 0.8683
+[2025-10-17 02:40:23] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:40:23] train dataset: size=20000
+[2025-10-17 02:40:23]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:40:23]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:40:23]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:40:23]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:40:23] val dataset: size=2000
+[2025-10-17 02:40:23]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:40:23]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:40:23]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:40:23]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:42:51] Epoch 30/300 - Train (148.0s)
+  Train - total_loss: 0.0000 | mse: 1.11e-06 | mae: 2.95e-04 | l_inf: 1.62e-02 | rel_L2: 1.5879 | loss_mse: 0.0000
+[2025-10-17 02:42:56]   Val (4.9s)
+  Val - mse: 3.64e-07 | mae: 1.27e-04 | l_inf: 4.59e-03 | rel_L2: 0.4322
+[2025-10-17 02:42:59] Saved visualization to save/sr_baseline/predictions_epoch_0030.png
+[2025-10-17 02:43:00] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:43:00] train dataset: size=20000
+[2025-10-17 02:43:00]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:43:00]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:43:00]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:43:00]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:43:00] val dataset: size=2000
+[2025-10-17 02:43:00]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:43:00]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:43:00]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:43:00]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:45:28] Epoch 31/300 - Train (148.2s)
+  Train - total_loss: 0.0000 | mse: 8.10e-07 | mae: 2.97e-04 | l_inf: 1.45e-02 | rel_L2: 1.7006 | loss_mse: 0.0000
+[2025-10-17 02:45:33]   Val (4.8s)
+  Val - mse: 2.04e-06 | mae: 4.29e-04 | l_inf: 1.05e-02 | rel_L2: 2.2228
+[2025-10-17 02:45:35] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:45:35] train dataset: size=20000
+[2025-10-17 02:45:35]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:45:35]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:45:35]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:45:35]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:45:35] val dataset: size=2000
+[2025-10-17 02:45:35]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:45:35]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:45:35]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:45:35]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:48:03] Epoch 32/300 - Train (148.1s)
+  Train - total_loss: 0.0000 | mse: 8.78e-07 | mae: 2.67e-04 | l_inf: 1.42e-02 | rel_L2: 1.4392 | loss_mse: 0.0000
+[2025-10-17 02:48:08]   Val (4.9s)
+  Val - mse: 9.74e-07 | mae: 1.81e-04 | l_inf: 7.21e-03 | rel_L2: 0.4956
+[2025-10-17 02:48:10] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:48:10] train dataset: size=20000
+[2025-10-17 02:48:10]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:48:10]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:48:10]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:48:10]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:48:10] val dataset: size=2000
+[2025-10-17 02:48:10]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:48:10]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:48:10]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:48:10]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:50:38] Epoch 33/300 - Train (148.0s)
+  Train - total_loss: 0.0000 | mse: 1.11e-07 | mae: 1.01e-04 | l_inf: 5.27e-03 | rel_L2: 0.4817 | loss_mse: 0.0000
+[2025-10-17 02:50:42]   Val (4.9s)
+  Val - mse: 2.21e-07 | mae: 2.52e-04 | l_inf: 3.58e-03 | rel_L2: 1.4234
+[2025-10-17 02:50:44] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:50:44] train dataset: size=20000
+[2025-10-17 02:50:44]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:50:44]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:50:44]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:50:44]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:50:44] val dataset: size=2000
+[2025-10-17 02:50:44]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:50:44]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:50:44]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:50:44]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:53:13] Epoch 34/300 - Train (148.6s)
+  Train - total_loss: 0.0000 | mse: 5.53e-07 | mae: 2.61e-04 | l_inf: 9.29e-03 | rel_L2: 1.4542 | loss_mse: 0.0000
+[2025-10-17 02:53:18]   Val (4.9s)
+  Val - mse: 2.01e-07 | mae: 2.01e-04 | l_inf: 3.72e-03 | rel_L2: 1.0487
+[2025-10-17 02:53:19] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:53:19] train dataset: size=20000
+[2025-10-17 02:53:19]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:53:19]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:53:19]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:53:19]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:53:19] val dataset: size=2000
+[2025-10-17 02:53:19]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:53:19]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:53:19]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:53:19]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:55:48] Epoch 35/300 - Train (148.3s)
+  Train - total_loss: 0.0000 | mse: 1.11e-06 | mae: 1.92e-04 | l_inf: 1.55e-02 | rel_L2: 0.8743 | loss_mse: 0.0000
+[2025-10-17 02:55:52]   Val (4.9s)
+  Val - mse: 1.64e-04 | mae: 1.27e-03 | l_inf: 8.59e-02 | rel_L2: 2.4977
+[2025-10-17 02:55:54] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:55:54] train dataset: size=20000
+[2025-10-17 02:55:54]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:55:54]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:55:54]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:55:54]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:55:54] val dataset: size=2000
+[2025-10-17 02:55:54]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:55:54]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:55:54]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:55:54]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:58:23] Epoch 36/300 - Train (148.2s)
+  Train - total_loss: 0.0000 | mse: 5.88e-07 | mae: 1.92e-04 | l_inf: 1.10e-02 | rel_L2: 1.0266 | loss_mse: 0.0000
+[2025-10-17 02:58:27]   Val (4.9s)
+  Val - mse: 1.25e-07 | mae: 8.70e-05 | l_inf: 2.76e-03 | rel_L2: 0.2138
+[2025-10-17 02:58:29] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 02:58:29] train dataset: size=20000
+[2025-10-17 02:58:29]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:58:29]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:58:29]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:58:29]   hr_source: shape=(1, 256, 256)
+[2025-10-17 02:58:29] val dataset: size=2000
+[2025-10-17 02:58:29]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 02:58:29]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 02:58:29]   lr_source: shape=(1, 92, 92)
+[2025-10-17 02:58:29]   hr_source: shape=(1, 256, 256)
+[2025-10-17 03:00:57] Epoch 37/300 - Train (148.2s)
+  Train - total_loss: 0.0000 | mse: 5.67e-07 | mae: 2.03e-04 | l_inf: 9.81e-03 | rel_L2: 1.1246 | loss_mse: 0.0000
+[2025-10-17 03:01:02]   Val (4.9s)
+  Val - mse: 2.08e-06 | mae: 2.55e-04 | l_inf: 8.14e-03 | rel_L2: 0.7863
+[2025-10-17 03:01:03]   Learning rate reduced to 5.00e-04
+[2025-10-17 03:01:04] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 03:01:04] train dataset: size=20000
+[2025-10-17 03:01:04]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 03:01:04]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 03:01:04]   lr_source: shape=(1, 92, 92)
+[2025-10-17 03:01:04]   hr_source: shape=(1, 256, 256)
+[2025-10-17 03:01:04] val dataset: size=2000
+[2025-10-17 03:01:04]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 03:01:04]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 03:01:04]   lr_source: shape=(1, 92, 92)
+[2025-10-17 03:01:04]   hr_source: shape=(1, 256, 256)
+[2025-10-17 03:03:32] Epoch 38/300 - Train (148.3s)
+  Train - total_loss: 0.0000 | mse: 1.39e-08 | mae: 4.34e-05 | l_inf: 2.30e-03 | rel_L2: 0.2237 | loss_mse: 0.0000
+[2025-10-17 03:03:37]   Val (4.9s)
+  Val - mse: 1.60e-06 | mae: 1.65e-04 | l_inf: 9.06e-03 | rel_L2: 0.2406
+[2025-10-17 03:03:38]   Learning rate reduced to 5.00e-04
+[2025-10-17 03:03:39] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 03:03:39] train dataset: size=20000
+[2025-10-17 03:03:39]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 03:03:39]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 03:03:39]   lr_source: shape=(1, 92, 92)
+[2025-10-17 03:03:39]   hr_source: shape=(1, 256, 256)
+[2025-10-17 03:03:39] val dataset: size=2000
+[2025-10-17 03:03:39]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 03:03:39]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 03:03:39]   lr_source: shape=(1, 92, 92)
+[2025-10-17 03:03:39]   hr_source: shape=(1, 256, 256)
+[2025-10-17 03:06:07] Epoch 39/300 - Train (148.2s)
+  Train - total_loss: 0.0000 | mse: 8.43e-08 | mae: 8.74e-05 | l_inf: 3.47e-03 | rel_L2: 0.4842 | loss_mse: 0.0000
+[2025-10-17 03:06:12]   Val (4.9s)
+  Val - mse: 8.68e-07 | mae: 1.16e-04 | l_inf: 6.78e-03 | rel_L2: 0.1482
+[2025-10-17 03:06:14] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 03:06:14] train dataset: size=20000
+[2025-10-17 03:06:14]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 03:06:14]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 03:06:14]   lr_source: shape=(1, 92, 92)
+[2025-10-17 03:06:14]   hr_source: shape=(1, 256, 256)
+[2025-10-17 03:06:14] val dataset: size=2000
+[2025-10-17 03:06:14]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 03:06:14]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 03:06:14]   lr_source: shape=(1, 92, 92)
+[2025-10-17 03:06:14]   hr_source: shape=(1, 256, 256)
+[2025-10-17 03:08:42] Epoch 40/300 - Train (147.9s)
+  Train - total_loss: 0.0000 | mse: 4.89e-08 | mae: 5.17e-05 | l_inf: 3.74e-03 | rel_L2: 0.2456 | loss_mse: 0.0000
+[2025-10-17 04:13:13]   Val (3871.5s)
+  Val - mse: 8.74e-07 | mae: 1.54e-04 | l_inf: 4.99e-03 | rel_L2: 0.2986 | fem_mse: 0.0000 | fem_l_inf: 0.0013
+[2025-10-17 04:13:16] Saved visualization to save/sr_baseline/predictions_epoch_0040.png
+[2025-10-17 04:13:18] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:13:18] train dataset: size=20000
+[2025-10-17 04:13:18]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:13:18]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:13:18]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:13:18]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:13:18] val dataset: size=2000
+[2025-10-17 04:13:18]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:13:18]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:13:18]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:13:18]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:15:45] Epoch 41/300 - Train (147.2s)
+  Train - total_loss: 0.0000 | mse: 7.82e-08 | mae: 9.48e-05 | l_inf: 4.28e-03 | rel_L2: 0.5203 | loss_mse: 0.0000
+[2025-10-17 04:15:50]   Val (4.9s)
+  Val - mse: 1.03e-06 | mae: 1.57e-04 | l_inf: 6.83e-03 | rel_L2: 0.4725
+[2025-10-17 04:15:51] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:15:51] train dataset: size=20000
+[2025-10-17 04:15:51]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:15:51]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:15:51]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:15:51]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:15:51] val dataset: size=2000
+[2025-10-17 04:15:51]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:15:51]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:15:51]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:15:51]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:18:20] Epoch 42/300 - Train (148.2s)
+  Train - total_loss: 0.0000 | mse: 6.32e-08 | mae: 6.56e-05 | l_inf: 4.13e-03 | rel_L2: 0.3338 | loss_mse: 0.0000
+[2025-10-17 04:18:24]   Val (4.9s)
+  Val - mse: 5.74e-07 | mae: 1.11e-04 | l_inf: 4.15e-03 | rel_L2: 0.2076
+[2025-10-17 04:18:26] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:18:26] train dataset: size=20000
+[2025-10-17 04:18:26]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:18:26]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:18:26]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:18:26]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:18:26] val dataset: size=2000
+[2025-10-17 04:18:26]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:18:26]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:18:26]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:18:26]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:20:54] Epoch 43/300 - Train (148.0s)
+  Train - total_loss: 0.0000 | mse: 7.46e-08 | mae: 1.01e-04 | l_inf: 4.29e-03 | rel_L2: 0.5708 | loss_mse: 0.0000
+[2025-10-17 04:20:59]   Val (4.9s)
+  Val - mse: 5.70e-08 | mae: 9.98e-05 | l_inf: 1.91e-03 | rel_L2: 0.4616
+[2025-10-17 04:21:01] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:21:01] train dataset: size=20000
+[2025-10-17 04:21:01]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:21:01]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:21:01]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:21:01]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:21:01] val dataset: size=2000
+[2025-10-17 04:21:01]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:21:01]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:21:01]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:21:01]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:23:29] Epoch 44/300 - Train (148.4s)
+  Train - total_loss: 0.0000 | mse: 7.16e-08 | mae: 8.34e-05 | l_inf: 4.22e-03 | rel_L2: 0.4486 | loss_mse: 0.0000
+[2025-10-17 04:23:34]   Val (4.9s)
+  Val - mse: 5.73e-07 | mae: 1.22e-04 | l_inf: 5.00e-03 | rel_L2: 0.3151
+[2025-10-17 04:23:36] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:23:36] train dataset: size=20000
+[2025-10-17 04:23:36]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:23:36]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:23:36]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:23:36]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:23:36] val dataset: size=2000
+[2025-10-17 04:23:36]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:23:36]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:23:36]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:23:36]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:26:04] Epoch 45/300 - Train (148.1s)
+  Train - total_loss: 0.0000 | mse: 5.67e-08 | mae: 7.67e-05 | l_inf: 3.91e-03 | rel_L2: 0.4115 | loss_mse: 0.0000
+[2025-10-17 04:26:09]   Val (4.9s)
+  Val - mse: 4.16e-07 | mae: 1.39e-04 | l_inf: 3.50e-03 | rel_L2: 0.4918
+[2025-10-17 04:26:11] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:26:11] train dataset: size=20000
+[2025-10-17 04:26:11]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:26:11]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:26:11]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:26:11]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:26:11] val dataset: size=2000
+[2025-10-17 04:26:11]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:26:11]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:26:11]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:26:11]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:28:39] Epoch 46/300 - Train (148.3s)
+  Train - total_loss: 0.0000 | mse: 7.27e-08 | mae: 8.36e-05 | l_inf: 4.33e-03 | rel_L2: 0.4432 | loss_mse: 0.0000
+[2025-10-17 04:28:44]   Val (4.9s)
+  Val - mse: 2.48e-06 | mae: 4.92e-04 | l_inf: 8.29e-03 | rel_L2: 2.4130
+[2025-10-17 04:28:46] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:28:46] train dataset: size=20000
+[2025-10-17 04:28:46]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:28:46]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:28:46]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:28:46]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:28:46] val dataset: size=2000
+[2025-10-17 04:28:46]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:28:46]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:28:46]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:28:46]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:31:14] Epoch 47/300 - Train (148.3s)
+  Train - total_loss: 0.0000 | mse: 5.87e-08 | mae: 6.06e-05 | l_inf: 4.00e-03 | rel_L2: 0.3081 | loss_mse: 0.0000
+[2025-10-17 04:31:19]   Val (4.9s)
+  Val - mse: 4.95e-07 | mae: 2.39e-04 | l_inf: 3.76e-03 | rel_L2: 1.1452
+[2025-10-17 04:31:21] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:31:21] train dataset: size=20000
+[2025-10-17 04:31:21]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:31:21]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:31:21]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:31:21]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:31:21] val dataset: size=2000
+[2025-10-17 04:31:21]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:31:21]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:31:21]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:31:21]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:33:49] Epoch 48/300 - Train (148.0s)
+  Train - total_loss: 0.0000 | mse: 8.15e-08 | mae: 8.34e-05 | l_inf: 4.48e-03 | rel_L2: 0.4364 | loss_mse: 0.0000
+[2025-10-17 04:33:54]   Val (4.9s)
+  Val - mse: 1.03e-07 | mae: 1.12e-04 | l_inf: 2.69e-03 | rel_L2: 0.5601
+[2025-10-17 04:33:55] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:33:55] train dataset: size=20000
+[2025-10-17 04:33:55]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:33:55]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:33:55]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:33:55]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:33:55] val dataset: size=2000
+[2025-10-17 04:33:55]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:33:55]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:33:55]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:33:55]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:36:23] Epoch 49/300 - Train (148.0s)
+  Train - total_loss: 0.0000 | mse: 8.04e-08 | mae: 9.57e-05 | l_inf: 4.35e-03 | rel_L2: 0.5545 | loss_mse: 0.0000
+[2025-10-17 04:36:28]   Val (4.9s)
+  Val - mse: 1.01e-06 | mae: 1.62e-04 | l_inf: 6.95e-03 | rel_L2: 0.5016
+[2025-10-17 04:36:30] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:36:30] train dataset: size=20000
+[2025-10-17 04:36:30]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:36:30]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:36:30]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:36:30]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:36:30] val dataset: size=2000
+[2025-10-17 04:36:30]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:36:30]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:36:30]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:36:30]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:38:58] Epoch 50/300 - Train (148.0s)
+  Train - total_loss: 0.0000 | mse: 7.32e-08 | mae: 7.19e-05 | l_inf: 4.06e-03 | rel_L2: 0.3783 | loss_mse: 0.0000
+[2025-10-17 04:39:03]   Val (4.9s)
+  Val - mse: 1.37e-05 | mae: 5.51e-04 | l_inf: 2.13e-02 | rel_L2: 1.6961
+[2025-10-17 04:39:06] Saved visualization to save/sr_baseline/predictions_epoch_0050.png
+[2025-10-17 04:39:07] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:39:07] train dataset: size=20000
+[2025-10-17 04:39:07]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:39:07]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:39:07]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:39:07]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:39:07] val dataset: size=2000
+[2025-10-17 04:39:07]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:39:07]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:39:07]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:39:07]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:41:35] Epoch 51/300 - Train (147.9s)
+  Train - total_loss: 0.0000 | mse: 5.51e-08 | mae: 5.26e-05 | l_inf: 4.16e-03 | rel_L2: 0.2595 | loss_mse: 0.0000
+[2025-10-17 04:41:40]   Val (4.9s)
+  Val - mse: 7.28e-07 | mae: 2.91e-04 | l_inf: 5.57e-03 | rel_L2: 1.4881
+[2025-10-17 04:41:42] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:41:42] train dataset: size=20000
+[2025-10-17 04:41:42]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:41:42]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:41:42]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:41:42]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:41:42] val dataset: size=2000
+[2025-10-17 04:41:42]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:41:42]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:41:42]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:41:42]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:44:10] Epoch 52/300 - Train (148.1s)
+  Train - total_loss: 0.0000 | mse: 5.80e-08 | mae: 8.54e-05 | l_inf: 4.05e-03 | rel_L2: 0.4733 | loss_mse: 0.0000
+[2025-10-17 04:44:15]   Val (4.9s)
+  Val - mse: 4.36e-08 | mae: 1.32e-04 | l_inf: 1.33e-03 | rel_L2: 0.7464
+[2025-10-17 04:44:17] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:44:17] train dataset: size=20000
+[2025-10-17 04:44:17]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:44:17]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:44:17]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:44:17]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:44:17] val dataset: size=2000
+[2025-10-17 04:44:17]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:44:17]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:44:17]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:44:17]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:46:45] Epoch 53/300 - Train (147.9s)
+  Train - total_loss: 0.0000 | mse: 6.92e-08 | mae: 7.47e-05 | l_inf: 4.23e-03 | rel_L2: 0.3934 | loss_mse: 0.0000
+[2025-10-17 04:46:50]   Val (4.9s)
+  Val - mse: 5.98e-07 | mae: 1.14e-04 | l_inf: 5.58e-03 | rel_L2: 0.2273
+[2025-10-17 04:46:51] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:46:51] train dataset: size=20000
+[2025-10-17 04:46:51]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:46:51]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:46:51]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:46:51]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:46:51] val dataset: size=2000
+[2025-10-17 04:46:51]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:46:51]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:46:51]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:46:51]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:49:20] Epoch 54/300 - Train (148.7s)
+  Train - total_loss: 0.0000 | mse: 6.22e-08 | mae: 6.88e-05 | l_inf: 4.22e-03 | rel_L2: 0.3608 | loss_mse: 0.0000
+[2025-10-17 04:49:25]   Val (5.0s)
+  Val - mse: 6.23e-08 | mae: 6.81e-05 | l_inf: 2.09e-03 | rel_L2: 0.1994
+[2025-10-17 04:49:27] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:49:27] train dataset: size=20000
+[2025-10-17 04:49:27]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:49:27]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:49:27]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:49:27]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:49:27] val dataset: size=2000
+[2025-10-17 04:49:27]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:49:27]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:49:27]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:49:27]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:51:56] Epoch 55/300 - Train (149.2s)
+  Train - total_loss: 0.0000 | mse: 1.20e-07 | mae: 1.07e-04 | l_inf: 5.22e-03 | rel_L2: 0.6019 | loss_mse: 0.0000
+[2025-10-17 04:52:01]   Val (5.2s)
+  Val - mse: 2.13e-07 | mae: 1.40e-04 | l_inf: 3.53e-03 | rel_L2: 0.6533
+[2025-10-17 04:52:03] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:52:03] train dataset: size=20000
+[2025-10-17 04:52:03]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:52:03]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:52:03]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:52:03]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:52:03] val dataset: size=2000
+[2025-10-17 04:52:03]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:52:03]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:52:03]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:52:03]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:54:32] Epoch 56/300 - Train (148.5s)
+  Train - total_loss: 0.0000 | mse: 3.37e-08 | mae: 6.20e-05 | l_inf: 2.95e-03 | rel_L2: 0.3418 | loss_mse: 0.0000
+[2025-10-17 04:54:36]   Val (4.9s)
+  Val - mse: 4.10e-08 | mae: 6.76e-05 | l_inf: 1.51e-03 | rel_L2: 0.1918
+[2025-10-17 04:54:38] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:54:38] train dataset: size=20000
+[2025-10-17 04:54:38]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:54:38]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:54:38]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:54:38]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:54:38] val dataset: size=2000
+[2025-10-17 04:54:38]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:54:38]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:54:38]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:54:38]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:57:07] Epoch 57/300 - Train (148.3s)
+  Train - total_loss: 0.0000 | mse: 5.62e-08 | mae: 7.68e-05 | l_inf: 3.94e-03 | rel_L2: 0.4256 | loss_mse: 0.0000
+[2025-10-17 04:57:11]   Val (4.9s)
+  Val - mse: 1.10e-05 | mae: 3.92e-04 | l_inf: 2.21e-02 | rel_L2: 0.5065
+[2025-10-17 04:57:13] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:57:13] train dataset: size=20000
+[2025-10-17 04:57:13]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:57:13]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:57:13]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:57:13]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:57:13] val dataset: size=2000
+[2025-10-17 04:57:13]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:57:13]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:57:13]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:57:13]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:59:41] Epoch 58/300 - Train (147.8s)
+  Train - total_loss: 0.0000 | mse: 8.74e-08 | mae: 8.62e-05 | l_inf: 5.10e-03 | rel_L2: 0.4844 | loss_mse: 0.0000
+[2025-10-17 04:59:46]   Val (4.9s)
+  Val - mse: 2.70e-08 | mae: 9.53e-05 | l_inf: 1.31e-03 | rel_L2: 0.4926
+[2025-10-17 04:59:48] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 04:59:48] train dataset: size=20000
+[2025-10-17 04:59:48]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:59:48]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:59:48]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:59:48]   hr_source: shape=(1, 256, 256)
+[2025-10-17 04:59:48] val dataset: size=2000
+[2025-10-17 04:59:48]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 04:59:48]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 04:59:48]   lr_source: shape=(1, 92, 92)
+[2025-10-17 04:59:48]   hr_source: shape=(1, 256, 256)
+[2025-10-17 05:02:15] Epoch 59/300 - Train (147.6s)
+  Train - total_loss: 0.0000 | mse: 6.54e-08 | mae: 5.94e-05 | l_inf: 4.73e-03 | rel_L2: 0.3041 | loss_mse: 0.0000
+[2025-10-17 05:02:20]   Val (4.9s)
+  Val - mse: 9.27e-08 | mae: 1.11e-04 | l_inf: 2.49e-03 | rel_L2: 0.4686
+[2025-10-17 05:02:22] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 05:02:22] train dataset: size=20000
+[2025-10-17 05:02:22]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 05:02:22]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 05:02:22]   lr_source: shape=(1, 92, 92)
+[2025-10-17 05:02:22]   hr_source: shape=(1, 256, 256)
+[2025-10-17 05:02:22] val dataset: size=2000
+[2025-10-17 05:02:22]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 05:02:22]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 05:02:22]   lr_source: shape=(1, 92, 92)
+[2025-10-17 05:02:22]   hr_source: shape=(1, 256, 256)
+[2025-10-17 05:04:50] Epoch 60/300 - Train (148.0s)
+  Train - total_loss: 0.0000 | mse: 9.90e-08 | mae: 7.85e-05 | l_inf: 4.92e-03 | rel_L2: 0.4208 | loss_mse: 0.0000
+[2025-10-17 06:09:19]   Val (3869.5s)
+  Val - mse: 9.78e-07 | mae: 1.56e-04 | l_inf: 5.66e-03 | rel_L2: 0.2615 | fem_mse: 0.0000 | fem_l_inf: 0.0014
+[2025-10-17 06:09:23] Saved visualization to save/sr_baseline/predictions_epoch_0060.png
+[2025-10-17 06:09:24] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 06:09:24] train dataset: size=20000
+[2025-10-17 06:09:24]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:09:24]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:09:24]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:09:24]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:09:24] val dataset: size=2000
+[2025-10-17 06:09:24]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:09:24]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:09:24]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:09:24]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:11:51] Epoch 61/300 - Train (147.1s)
+  Train - total_loss: 0.0000 | mse: 7.08e-08 | mae: 6.88e-05 | l_inf: 4.65e-03 | rel_L2: 0.3593 | loss_mse: 0.0000
+[2025-10-17 06:11:56]   Val (4.9s)
+  Val - mse: 7.35e-07 | mae: 1.24e-04 | l_inf: 4.57e-03 | rel_L2: 0.3128
+[2025-10-17 06:11:58] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 06:11:58] train dataset: size=20000
+[2025-10-17 06:11:58]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:11:58]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:11:58]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:11:58]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:11:58] val dataset: size=2000
+[2025-10-17 06:11:58]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:11:58]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:11:58]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:11:58]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:14:26] Epoch 62/300 - Train (147.9s)
+  Train - total_loss: 0.0000 | mse: 6.97e-08 | mae: 7.62e-05 | l_inf: 4.27e-03 | rel_L2: 0.4215 | loss_mse: 0.0000
+[2025-10-17 06:14:30]   Val (4.9s)
+  Val - mse: 1.54e-06 | mae: 1.54e-04 | l_inf: 8.34e-03 | rel_L2: 0.2666
+[2025-10-17 06:14:32] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 06:14:32] train dataset: size=20000
+[2025-10-17 06:14:32]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:14:32]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:14:32]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:14:32]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:14:32] val dataset: size=2000
+[2025-10-17 06:14:32]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:14:32]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:14:32]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:14:32]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:17:00] Epoch 63/300 - Train (147.9s)
+  Train - total_loss: 0.0000 | mse: 5.68e-08 | mae: 4.22e-05 | l_inf: 4.31e-03 | rel_L2: 0.2021 | loss_mse: 0.0000
+[2025-10-17 06:17:05]   Val (4.9s)
+  Val - mse: 1.01e-07 | mae: 9.23e-05 | l_inf: 2.34e-03 | rel_L2: 0.3120
+[2025-10-17 06:17:06]   Learning rate reduced to 2.50e-04
+[2025-10-17 06:17:07] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 06:17:07] train dataset: size=20000
+[2025-10-17 06:17:07]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:17:07]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:17:07]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:17:07]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:17:07] val dataset: size=2000
+[2025-10-17 06:17:07]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:17:07]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:17:07]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:17:07]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:19:35] Epoch 64/300 - Train (148.1s)
+  Train - total_loss: 0.0000 | mse: 6.80e-09 | mae: 2.72e-05 | l_inf: 1.65e-03 | rel_L2: 0.1455 | loss_mse: 0.0000
+[2025-10-17 06:19:40]   Val (4.9s)
+  Val - mse: 2.04e-07 | mae: 2.54e-04 | l_inf: 2.51e-03 | rel_L2: 1.3881
+[2025-10-17 06:19:40]   Learning rate reduced to 2.50e-04
+[2025-10-17 06:19:42] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 06:19:42] train dataset: size=20000
+[2025-10-17 06:19:42]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:19:42]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:19:42]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:19:42]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:19:42] val dataset: size=2000
+[2025-10-17 06:19:42]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:19:42]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:19:42]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:19:42]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:22:10] Epoch 65/300 - Train (148.1s)
+  Train - total_loss: 0.0000 | mse: 1.43e-08 | mae: 3.98e-05 | l_inf: 2.23e-03 | rel_L2: 0.2167 | loss_mse: 0.0000
+[2025-10-17 06:22:15]   Val (4.9s)
+  Val - mse: 1.98e-07 | mae: 1.20e-04 | l_inf: 3.53e-03 | rel_L2: 0.4233
+[2025-10-17 06:22:16] Saved training history to save/sr_baseline/training_history.png
+[2025-10-17 06:22:16] train dataset: size=20000
+[2025-10-17 06:22:16]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:22:16]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:22:16]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:22:16]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:22:16] val dataset: size=2000
+[2025-10-17 06:22:16]   lr_solution: shape=(1, 92, 92)
+[2025-10-17 06:22:16]   hr_solution: shape=(1, 256, 256)
+[2025-10-17 06:22:16]   lr_source: shape=(1, 92, 92)
+[2025-10-17 06:22:16]   hr_source: shape=(1, 256, 256)
+[2025-10-17 06:24:44] Epoch 66/300 - Train (147.9s)
+  Train - total_loss: 0.0000 | mse: 2.84e-08 | mae: 4.86e-05 | l_inf: 2.83e-03 | rel_L2: 0.2669 | loss_mse: 0.0000
+[2025-10-17 06:24:49]   Val (5.0s)
+  Val - mse: 1.12e-06 | mae: 1.21e-04 | l_inf: 6.62e-03 | rel_L2: 0.1908
+[2025-10-17 06:24:50] Early stopping triggered!
+[2025-10-17 06:24:50] Training completed!
+[2025-10-17 06:24:50] Best validation MSE: 1.70e-08
+==========================================
+Training completed successfully at Fri Oct 17 06:24:51 EDT 2025
+Results saved to: save/sr_baseline/
+==========================================
+Running evaluation on best model...
+[2025-10-17 06:25:10] Evaluating model from: save/sr_baseline/epoch-best.pth
+[2025-10-17 06:25:10] Output directory: results/sr_baseline/epoch-best
+[2025-10-17 06:25:11] Model: SuperResUNetDirect
+[2025-10-17 06:25:11] Parameters: 20.55M
+[2025-10-17 06:25:11] Starting evaluation...
+[2025-10-17 06:58:31] 
+=== Evaluation Results ===
+[2025-10-17 06:58:31] 
+Super-Resolution Model:
+[2025-10-17 06:58:31]   sr_mse: 1.09e-08 ± 2.42e-08
+[2025-10-17 06:58:31]   sr_mae: 5.42e-05 ± 2.16e-05
+[2025-10-17 06:58:31]   sr_l_inf: 9.02e-04 ± 6.25e-04
+[2025-10-17 06:58:31]   sr_relative_l2: 2.61e-01 ± 5.75e-02
+[2025-10-17 06:58:31] 
+Bilinear Baseline:
+[2025-10-17 06:58:31]   bilinear_mse: 6.70e-11 ± 2.45e-11
+[2025-10-17 06:58:31]   bilinear_mae: 4.80e-06 ± 5.05e-07
+[2025-10-17 06:58:31]   bilinear_l_inf: 1.49e-04 ± 5.32e-05
+[2025-10-17 06:58:31]   bilinear_relative_l2: 3.65e-02 ± 7.60e-03
+[2025-10-17 06:58:31] 
+FEM Comparison:
+[2025-10-17 06:58:31]   fem_mse: 2.64e-07 ± 2.43e-07
+[2025-10-17 06:58:31]   fem_l_inf: 8.46e-04 ± 3.67e-04
+[2025-10-17 06:58:31]   fem_relative_l2: 2.60e+00 ± 4.34e-01
+[2025-10-17 06:58:31] 
+Physics Consistency:
+[2025-10-17 06:58:31]   Mean physics residual: 3.16e+01
+[2025-10-17 06:58:31]   Max physics residual: 2.82e+02
+[2025-10-17 06:58:31] 
+Improvement over bilinear: -16159.6%
+[2025-10-17 06:58:31] 
+Saved results to results/sr_baseline/epoch-best/evaluation_results.json
+[2025-10-17 06:58:31] 
+Generating visualizations...
+[2025-10-17 06:58:35] Saved visualization to results/sr_baseline/epoch-best/evaluation_visualization.png
+[2025-10-17 06:58:35] 
+Performing frequency analysis...
+[2025-10-17 06:58:35] Evaluating frequency response...
+[2025-10-17 06:58:36] Saved frequency analysis to results/sr_baseline/epoch-best/frequency_analysis.png
+[2025-10-17 06:58:36] Saved frequency analysis to results/sr_baseline/epoch-best/frequency_analysis.json
+[2025-10-17 06:58:36] 
+Evaluation complete!
+==========================================
+Evaluation completed
+Results saved to: results/sr_baseline/
+==========================================
+Running accuracy test against FEM...
+[2025-10-17 06:58:40] ============================================================
+[2025-10-17 06:58:40] Super-Resolution Accuracy Test
+[2025-10-17 06:58:40] ============================================================
+[2025-10-17 06:58:40] Config: configs/poisson2d_sr_baseline.yaml
+[2025-10-17 06:58:40] Checkpoint: save/sr_baseline/epoch-best.pth
+[2025-10-17 06:58:40] Frequency range: [1, 10]
+[2025-10-17 06:58:40] Number of tests: 50
+[2025-10-17 06:58:40] Model loaded: SuperResUNetDirect
+[2025-10-17 06:58:40] Parameters: 20.55M
+[2025-10-17 06:58:40] 
+Visualizing specific cases...
+[2025-10-17 06:58:40]   Testing k=2, l=3...
+[2025-10-17 06:59:01]     SR vs Analytical MSE: 2.38e-08
+[2025-10-17 06:59:01]     SR vs FEM MSE: 7.73e-07
+[2025-10-17 06:59:01]     FEM vs Analytical MSE: 5.52e-07
+[2025-10-17 06:59:01]     Saved to test_results/sr_baseline/case_k2_l3.png
+[2025-10-17 06:59:01]   Testing k=5, l=7...
+[2025-10-17 06:59:22]     SR vs Analytical MSE: 1.54e-09
+[2025-10-17 06:59:22]     SR vs FEM MSE: 2.34e-08
+[2025-10-17 06:59:22]     FEM vs Analytical MSE: 1.65e-08
+[2025-10-17 06:59:22]     Saved to test_results/sr_baseline/case_k5_l7.png
+[2025-10-17 06:59:22] 
+Running systematic accuracy tests...
+[2025-10-17 06:59:22] Testing on 50 frequency combinations...
+[2025-10-17 06:59:41]   k=7, l=4: SR MSE=1.66e-09, FEM MSE=1.30e-08
+[2025-10-17 07:00:01]   k=8, l=5: SR MSE=1.44e-09, FEM MSE=7.25e-09
+[2025-10-17 07:00:20]   k=7, l=10: SR MSE=9.71e-10, FEM MSE=4.10e-09
+[2025-10-17 07:00:39]   k=3, l=7: SR MSE=1.54e-09, FEM MSE=3.05e-08
+[2025-10-17 07:00:59]   k=8, l=5: SR MSE=1.44e-09, FEM MSE=7.25e-09
+[2025-10-17 07:01:18]   k=4, l=8: SR MSE=1.47e-09, FEM MSE=1.56e-08
+[2025-10-17 07:01:38]   k=8, l=3: SR MSE=1.64e-09, FEM MSE=8.75e-09
+[2025-10-17 07:01:57]   k=6, l=5: SR MSE=1.64e-09, FEM MSE=1.85e-08
+[2025-10-17 07:02:16]   k=2, l=8: SR MSE=1.51e-09, FEM MSE=2.33e-08
+[2025-10-17 07:02:36]   k=6, l=2: SR MSE=2.49e-09, FEM MSE=2.84e-08
+[2025-10-17 07:02:55]   k=5, l=1: SR MSE=1.08e-08, FEM MSE=6.22e-08
+[2025-10-17 07:03:14]   k=10, l=6: SR MSE=1.02e-09, FEM MSE=3.03e-09
+[2025-10-17 07:03:33]   k=9, l=1: SR MSE=1.57e-09, FEM MSE=6.04e-09
+[2025-10-17 07:03:53]   k=10, l=3: SR MSE=1.16e-09, FEM MSE=3.71e-09
+[2025-10-17 07:04:12]   k=7, l=4: SR MSE=1.66e-09, FEM MSE=1.30e-08
+[2025-10-17 07:04:31]   k=9, l=3: SR MSE=1.44e-09, FEM MSE=5.57e-09
+[2025-10-17 07:04:51]   k=5, l=3: SR MSE=4.85e-09, FEM MSE=4.94e-08
+[2025-10-17 07:05:10]   k=7, l=5: SR MSE=1.60e-09, FEM MSE=1.14e-08
+[2025-10-17 07:05:29]   k=9, l=7: SR MSE=1.04e-09, FEM MSE=3.87e-09
+[2025-10-17 07:05:48]   k=2, l=4: SR MSE=1.29e-08, FEM MSE=2.50e-07
+[2025-10-17 07:06:08]   k=9, l=2: SR MSE=1.52e-09, FEM MSE=5.84e-09
+[2025-10-17 07:06:27]   k=10, l=9: SR MSE=9.66e-10, FEM MSE=2.19e-09
+[2025-10-17 07:06:46]   k=10, l=5: SR MSE=1.06e-09, FEM MSE=3.29e-09
+[2025-10-17 07:07:06]   k=2, l=4: SR MSE=1.29e-08, FEM MSE=2.50e-07
+[2025-10-17 07:07:25]   k=7, l=8: SR MSE=1.10e-09, FEM MSE=6.46e-09
+[2025-10-17 07:07:44]   k=3, l=1: SR MSE=2.78e-08, FEM MSE=4.68e-07
+[2025-10-17 07:08:04]   k=4, l=2: SR MSE=1.27e-08, FEM MSE=1.32e-07
+[2025-10-17 07:08:24]   k=8, l=4: SR MSE=1.56e-09, FEM MSE=8.06e-09
+[2025-10-17 07:08:43]   k=2, l=6: SR MSE=2.29e-09, FEM MSE=6.61e-08
+[2025-10-17 07:09:03]   k=6, l=10: SR MSE=9.86e-10, FEM MSE=5.17e-09
+[2025-10-17 07:09:23]   k=4, l=6: SR MSE=1.58e-09, FEM MSE=3.43e-08
+[2025-10-17 07:09:42]   k=2, l=10: SR MSE=1.10e-09, FEM MSE=1.01e-08
+[2025-10-17 07:10:02]   k=2, l=10: SR MSE=1.10e-09, FEM MSE=1.01e-08
+[2025-10-17 07:10:21]   k=4, l=8: SR MSE=1.47e-09, FEM MSE=1.56e-08
+[2025-10-17 07:10:41]   k=7, l=9: SR MSE=1.02e-09, FEM MSE=5.16e-09
+[2025-10-17 07:11:00]   k=8, l=5: SR MSE=1.44e-09, FEM MSE=7.25e-09
+[2025-10-17 07:11:20]   k=2, l=5: SR MSE=8.41e-09, FEM MSE=1.23e-07
+[2025-10-17 07:11:39]   k=8, l=10: SR MSE=9.63e-10, FEM MSE=3.20e-09
+[2025-10-17 07:11:59]   k=9, l=9: SR MSE=9.72e-10, FEM MSE=2.92e-09
+[2025-10-17 07:12:19]   k=1, l=9: SR MSE=1.41e-09, FEM MSE=1.64e-08
+[2025-10-17 07:12:38]   k=7, l=9: SR MSE=1.02e-09, FEM MSE=5.16e-09
+[2025-10-17 07:12:58]   k=8, l=1: SR MSE=1.71e-09, FEM MSE=9.64e-09
+[2025-10-17 07:13:17]   k=8, l=8: SR MSE=1.04e-09, FEM MSE=4.68e-09
+[2025-10-17 07:13:37]   k=3, l=1: SR MSE=2.78e-08, FEM MSE=4.68e-07
+[2025-10-17 07:13:56]   k=8, l=3: SR MSE=1.64e-09, FEM MSE=8.75e-09
+[2025-10-17 07:14:16]   k=3, l=1: SR MSE=2.78e-08, FEM MSE=4.68e-07
+[2025-10-17 07:14:35]   k=5, l=10: SR MSE=1.01e-09, FEM MSE=6.40e-09
+[2025-10-17 07:14:55]   k=7, l=10: SR MSE=9.71e-10, FEM MSE=4.10e-09
+[2025-10-17 07:15:14]   k=9, l=7: SR MSE=1.04e-09, FEM MSE=3.87e-09
+[2025-10-17 07:15:34]   k=9, l=8: SR MSE=9.96e-10, FEM MSE=3.39e-09
+[2025-10-17 07:15:34] 
+Analyzing results...
+[2025-10-17 07:15:34] 
+============================================================
+[2025-10-17 07:15:34] ACCURACY TEST RESULTS
+[2025-10-17 07:15:34] ============================================================
+[2025-10-17 07:15:34] 
+Super-Resolution vs Analytical Solution:
+[2025-10-17 07:15:34]   MSE: 4.02e-09 ± 6.77e-09
+[2025-10-17 07:15:34]   L∞:  2.23e-04 ± 1.65e-04
+[2025-10-17 07:15:34]   Relative L2: 0.2595
+[2025-10-17 07:15:34] 
+FEM vs Analytical Solution (Reference):
+[2025-10-17 07:15:34]   MSE: 5.44e-08 ± 1.17e-07
+[2025-10-17 07:15:34]   L∞:  3.39e-04 ± 3.41e-04
+[2025-10-17 07:15:34] 
+Bilinear Interpolation vs Analytical (Baseline):
+[2025-10-17 07:15:34]   MSE: 5.80e-11 ± 2.82e-11
+[2025-10-17 07:15:34]   L∞:  6.37e-05 ± 3.34e-05
+[2025-10-17 07:15:34] 
+------------------------------------------------------------
+[2025-10-17 07:15:34] ACCURACY ASSESSMENT:
+[2025-10-17 07:15:34] ------------------------------------------------------------
+[2025-10-17 07:15:34] ✓ TARGET ACHIEVED: SR MSE < 1e-8
+[2025-10-17 07:15:34] ✓ FEM-LEVEL ACCURACY: SR error comparable to FEM
+[2025-10-17 07:15:34] 
+Improvement over bilinear: -6831.9%
+[2025-10-17 07:15:34] SR/FEM error ratio: 0.07x
+==========================================
+All tasks completed successfully!
+Final results in: test_results/sr_baseline/

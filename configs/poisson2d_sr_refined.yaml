@@ -1,0 +1,76 @@
+# Refined configuration for best accuracy
+# Combines best practices from baseline experiments
+
+train_dataset:
+  dataset:
+    name: poisson2d-sr-online
+    args:
+      num_samples: 20000  # Larger dataset
+      hr_resolution: 256
+      lr_resolution: 92
+      freq_range: [1, 10]
+      sample_types: ['single', 'pair', 'superposition']
+      downsample_method: area  # Better for downsampling
+      use_antialias: true  # Anti-aliasing for better quality
+      seed: 42
+  batch_size: 6
+
+val_dataset:
+  dataset:
+    name: poisson2d-sr-online-fixed
+    args:
+      num_samples: 2000
+      hr_resolution: 256
+      lr_resolution: 92
+      freq_range: [1, 10]
+      sample_types: ['single', 'pair', 'superposition']
+      downsample_method: area
+      use_antialias: true
+      seed: 123456
+  batch_size: 6
+
+model:
+  name: sr-unet-direct
+  args:
+    in_channels: 1
+    out_channels: 1
+    base_channels: 96  # Larger model
+    num_levels: 5
+    kernel_size: 3
+    padding_mode: reflect
+    lr_size: 92
+    hr_size: 256
+    initial_upsample: learned  # Learned upsampling
+
+optimizer:
+  name: adamw  # AdamW for better regularization
+  args:
+    lr: 5.0e-4
+    weight_decay: 1.0e-5
+
+# Refined loss configuration
+loss_weights:
+  mse: 1.0
+  gradient: 0.2    # Higher weight for edge preservation
+  physics: 0.02    # Physics consistency
+  frequency: 0.005  # Frequency preservation
+
+# Extended training
+epoch_max: 600
+epoch_val: 1
+epoch_vis: 20
+early_stopping_patience: 100
+
+# Refined scheduler
+reduce_lr_on_plateau:
+  mode: min
+  factor: 0.7  # Gentler reduction
+  patience: 30
+  threshold: 5.0e-8  # Very strict threshold
+  min_lr: 1.0e-8
+  cooldown: 10
+  verbose: true
+
+grad_clip: 0.5  # Stricter clipping
+use_double_precision: true  # For very small losses
+seed: 42
